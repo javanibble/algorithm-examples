@@ -1,9 +1,7 @@
 package com.javanibble.sort;
 
-
 import com.javanibble.sort.utils.SortAlgorithm;
 import com.javanibble.sort.utils.SortUtils;
-
 
 /**
  * Implementation of the Bubble Sort algorithm.

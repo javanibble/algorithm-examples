@@ -1,7 +1,6 @@
 package com.javanibble.sort;
 
 import static com.javanibble.sort.utils.SortUtils.less;
-
 import com.javanibble.sort.utils.SortAlgorithm;
 
 /**
