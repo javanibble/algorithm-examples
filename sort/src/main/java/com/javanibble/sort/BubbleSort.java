@@ -9,10 +9,6 @@ import com.javanibble.sort.utils.SortUtils;
  * <p>This algorithm was taken from the
  * <a href="https://github.com/TheAlgorithms/Java">TheAlgorithms/Java</a> repository.
  * See the original <a href="https://github.com/TheAlgorithms/Java/blob/master/src/main/java/com/thealgorithms/sorts/BubbleSort.java">BubbleSort</a> class.
- *
- * @author Varun Upadhyay (https://github.com/varunu28)
- * @author Podshivalov Nikita (https://github.com/nikitap492)
- * @see SortAlgorithm
  */
 class BubbleSort implements SortAlgorithm {
 

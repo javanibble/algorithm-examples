@@ -9,8 +9,6 @@ import com.javanibble.sort.utils.SortUtils;
  * <p>This algorithm was taken from the
  * <a href="https://github.com/TheAlgorithms/Java">TheAlgorithms/Java</a> repository.
  * See the original <a href="https://github.com/TheAlgorithms/Java/blob/master/src/main/java/com/thealgorithms/sorts/HeapSort.java">HeapSort</a> class.
- *
- * @see SortAlgorithm
  */
 public class HeapSort implements SortAlgorithm {
 
