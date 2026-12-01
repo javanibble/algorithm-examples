@@ -53,7 +53,7 @@ public final class SortUtils {
      * @param secondElement the second element to compare
      * @return true if the first element is greater than or equal to the second, false otherwise
      */
-    static <T extends Comparable<T>> boolean greaterOrEqual(T firstElement, T secondElement) {
+    public static <T extends Comparable<T>> boolean greaterOrEqual(T firstElement, T secondElement) {
         return firstElement.compareTo(secondElement) >= 0;
     }
 
