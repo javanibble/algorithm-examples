@@ -12,6 +12,7 @@
 
 	<modules>
 		<module>sort</module>
+		<module>string</module>
 	</modules>
 
 	<properties>
